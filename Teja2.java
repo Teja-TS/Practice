@@ -3,5 +3,6 @@ public class Teja2{
       int a = 5;
       int b = 10;
       Sysem.out.println(a+b);
+        System.out.println("Successfully added");
     }
 }
